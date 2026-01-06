@@ -24,6 +24,7 @@ pipeline {
         stage('Build') {
             steps {
                 sh 'echo Building... > /tmp/build.txt'
+                sh 'echo in qa repo ...'
                 sh '/var/jenkins_home/userinfo.sh'
             }
         }
